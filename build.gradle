@@ -18,9 +18,9 @@ repositories {
 }
 
 dependencies {
-    compileOnly 'io.papermc.paper:paper-api:26.3.build.175-stable'
+    compileOnly 'io.papermc.paper:paper-api:26.3.build.277-stable'
     compileOnly 'de.bluecolored:bluemap-api:2.7.7'
-    testImplementation 'io.papermc.paper:paper-api:26.3.build.175-stable'
+    testImplementation 'io.papermc.paper:paper-api:26.3.build.277-stable'
     testImplementation 'org.junit.jupiter:junit-jupiter:5.12.2'
     testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
 }
