@@ -26,7 +26,7 @@ Config is `src/main/resources/config.yml`; command/permission metadata is `plugi
   fresh-world reset deletes it only as an explicit owner-authorized step — never on your own.
 - Layout version 3 upgrades are additive and never overwrite an existing house or chest.
 - Prefer built-in Paper/Bukkit events and APIs over custom machinery; BlueMap is a softdepend.
-- MCSManager owns the container, itzg Paper image and runtime; this plugin does not manage them.
+- The server's deployment owns the container, itzg Paper image and runtime; this plugin does not manage them.
 
 ## Build and test
 
